@@ -1,3 +1,4 @@
+# Download and Setup
 ## Step 1: Download GitHub Desktop
 
 ### Windows:
