@@ -2,7 +2,7 @@ This page is intended purely for internal documentation and MAY or MAY NOT be us
 
 Here's a few steps for those unaware of how GitHub works
 
-## Step 1. Create Access Tokens
+## Step 1: Create Access Tokens
 1. Go To [GitHub](https://github.com/)
 2. **Sign-In**
 3. On the Top Right Corner, **Profile** -→ **Settings**
@@ -15,7 +15,7 @@ Here's a few steps for those unaware of how GitHub works
 7. Click on **Generate Token**.
 8. This will generate a code, copy this code and store it in a very very very safe place (No not in a Notepad .txt file)
 
-## Cloning the Repo
+## Step 2: Cloning the Repo
 > Windows: make sure to install [git](https://git-scm.com/downloads) and make sure its added to the PATH.
 1. Open **Terminal** (Windows Terminal/ Bash/ Fish / Zsh Shell ).
 2. (Optional) Create a new Folder or Change directory to your desired location using
@@ -41,7 +41,7 @@ git clone https://github.com/1412kauti/space_gripper.git
 4. This will prompt for a username, use your github username (NOT THE EMAIL) and press `Enter/Return`.
 5. For the password, paste the Personal Access Token (PAT) from the previous step. (No Not your Github Password...it wont work)
 
-## Contributing to the Project:
+## Step 3: Contributing to the Project:
 
 1. After cloning the project, `cd` into the cloned project:
 ```
